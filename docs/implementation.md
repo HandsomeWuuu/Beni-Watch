@@ -63,4 +63,4 @@ python3 -m venv .venv
 
 ## 5. 更新在线预览
 
-修改 `preview/Beni.html` 并推送到 `main` 后，[发布工作流](../.github/workflows/pages.yml) 会把该文件复制为 `index.html`，只部署这一份独立网页。可以在 [Actions](https://github.com/HandsomeWuuu/Beni-Watch/actions/workflows/pages.yml) 查看进度或手动重新部署。更新网站不会替换已发布的手表安装包。
+修改 `preview/Beni.html` 或 `preview/media/` 并推送到 `main` 后，[发布工作流](../.github/workflows/pages.yml) 会把网页复制为 `index.html`，并一起部署宣传片和海报。访问 [宣传片直达链接](https://handsomewuuu.github.io/Beni-Watch/#film) 会直接打开播放器，普通预览页在点击播放后才加载视频。可以在 [Actions](https://github.com/HandsomeWuuu/Beni-Watch/actions/workflows/pages.yml) 查看进度或手动重新部署。更新网站不会替换已发布的手表安装包。

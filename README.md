@@ -2,7 +2,7 @@
 
 给 Garmin Forerunner 255 做的圣诞表盘。抬腕时，戴红帽子的 Beni 会转一圈、来个空翻，或者两轮贴地左右压腿。每次播放约 3 秒，随后回到笑眼常显画面。
 
-**[在线体验 Beni 动画](https://handsomewuuu.github.io/Beni-Watch/)** · [下载表盘 BENI.PRG](https://github.com/HandsomeWuuu/Beni-Watch/releases/latest/download/BENI.PRG) · [离线预览](https://github.com/HandsomeWuuu/Beni-Watch/releases/latest/download/Beni.html) · [实现与编译](docs/implementation.md) · [版本记录](https://github.com/HandsomeWuuu/Beni-Watch/releases)
+**[观看 30 秒宣传片](https://handsomewuuu.github.io/Beni-Watch/#film)** · **[在线体验 Beni 动画](https://handsomewuuu.github.io/Beni-Watch/)** · [下载表盘 BENI.PRG](https://github.com/HandsomeWuuu/Beni-Watch/releases/latest/download/BENI.PRG) · [离线预览](https://github.com/HandsomeWuuu/Beni-Watch/releases/latest/download/Beni.html) · [实现与编译](docs/implementation.md) · [版本记录](https://github.com/HandsomeWuuu/Beni-Watch/releases)
 
 <p align="center">
   <a href="https://handsomewuuu.github.io/Beni-Watch/"><img src="preview/Beni.gif" width="330" alt="佩戴圣诞帽的 Beni 在圆形表盘中轮播十个动作"></a>

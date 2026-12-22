@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - preview/Beni.html
+      - preview/media/**
       - .github/workflows/pages.yml
   workflow_dispatch:
 
@@ -27,10 +28,11 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - name: Prepare standalone watch face
+      - name: Prepare watch face and film
         run: |
           mkdir site
           cp preview/Beni.html site/index.html
+          cp -R preview/media site/
       - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: site
