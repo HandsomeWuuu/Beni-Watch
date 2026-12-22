@@ -2,17 +2,17 @@
 
 给 Garmin Forerunner 255 做的圣诞表盘。抬腕时，戴红帽子的 Beni 会转一圈、来个空翻，或者两轮贴地左右压腿。每次播放约 3 秒，随后回到笑眼常显画面。
 
-**[下载表盘 BENI.PRG](https://github.com/HandsomeWuuu/Beni-Watch/releases/latest/download/BENI.PRG)** · [下载互动预览](https://github.com/HandsomeWuuu/Beni-Watch/releases/latest/download/Beni.html) · [实现与编译](docs/implementation.md) · [版本记录](https://github.com/HandsomeWuuu/Beni-Watch/releases)
+**[在线体验 Beni 动画](https://handsomewuuu.github.io/Beni-Watch/)** · [下载表盘 BENI.PRG](https://github.com/HandsomeWuuu/Beni-Watch/releases/latest/download/BENI.PRG) · [离线预览](https://github.com/HandsomeWuuu/Beni-Watch/releases/latest/download/Beni.html) · [实现与编译](docs/implementation.md) · [版本记录](https://github.com/HandsomeWuuu/Beni-Watch/releases)
 
 <p align="center">
-  <img src="preview/Beni.gif" width="330" alt="佩戴圣诞帽的 Beni 在圆形表盘中轮播十个动作">
+  <a href="https://handsomewuuu.github.io/Beni-Watch/"><img src="preview/Beni.gif" width="330" alt="佩戴圣诞帽的 Beni 在圆形表盘中轮播十个动作"></a>
 </p>
 
 > 目前只支持 **Forerunner 255 标准版**（设备 ID 为 `fr255`，260 × 260）。255S、255 Music 和 255S Music 需要单独适配。上图是加上表壳的模拟预览，真机每次唤醒只播一段。
 
 ## 装到手表
 
-1. 下载上面的 **BENI.PRG**，保持文件名不变。直接安装只需要这个文件。想先试一试，可以下载 `Beni.html`，用浏览器离线打开，点击表盘、切换动作或拖动时间、电量和步数滑块。
+1. 下载上面的 **BENI.PRG**，保持文件名不变。直接安装只需要这个文件。想先试一试，打开[在线预览](https://handsomewuuu.github.io/Beni-Watch/)，点击表盘模拟抬腕，也可以切换动作或拖动时间、电量和步数滑块。
 2. 用支持数据传输的 USB 线连接手表。打开手表内部存储的 `GARMIN/APPS`（也可能显示为 `Garmin/Apps`），把 `BENI.PRG` 复制进去。如果已有同名文件，先确认来源并备份。
 3. 等待传输完成，断开连接。回到手表时间页，长按左中键 **UP**，进入 **表盘**，用 UP / DOWN 找到 **Beni**，按右上角 **START**，选择 **应用**。[佳明 255 表盘设置说明](https://www8.garmin.com/manuals-apac/webhelp/forerunner255series/ZH-CN/GUID-4E8C0CFC-2252-4FAA-95CE-F99EF767B57D-4630.html)
 

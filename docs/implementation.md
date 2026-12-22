@@ -10,7 +10,7 @@
 
 通过正交投影、深度缓冲和 4 倍超采样生成 170 × 118 的角色画面。每个 RGB 通道取 0、85、170 或 255，共 64 种颜色。10 段动作都从同一个待机姿态开始，3 秒后回到原位。每段按 100 ms 采样，算上收尾帧共 31 个位置。310 个位置去重后只需 280 张姿态图。
 
-仓库包含编译表盘所需的全部位图和索引。三维模型、原始照片和制作环境不随仓库分发。想看每个姿态，可离线打开 [Beni.html](../preview/Beni.html)，选中动作后点击「慢放」。预览的时间和健康数据都是演示值。
+仓库包含编译表盘所需的全部位图和索引。三维模型、原始照片和制作环境不随仓库分发。打开[在线预览](https://handsomewuuu.github.io/Beni-Watch/)，选中动作后点击「慢放」，即可逐个观察姿态。也可以下载 [Beni.html](https://github.com/HandsomeWuuu/Beni-Watch/releases/latest/download/Beni.html) 离线使用。预览的时间和健康数据都是演示值。
 
 ## 2. 在手表上播放
 
@@ -60,3 +60,7 @@ python3 -m venv .venv
 ```
 
 脚本从网页内嵌的图集和帧表读取参考图，再按 Monkey C 的资源编号和坐标还原每帧，逐像素比较。同时检查左右压腿的第 4 至 27 帧，两轮底部都应落在角色区域的第 108 行（从 0 计）。它不测试设备帧率、续航或背光。
+
+## 5. 更新在线预览
+
+修改 `preview/Beni.html` 并推送到 `main` 后，[发布工作流](../.github/workflows/pages.yml) 会把该文件复制为 `index.html`，只部署这一份独立网页。可以在 [Actions](https://github.com/HandsomeWuuu/Beni-Watch/actions/workflows/pages.yml) 查看进度或手动重新部署。更新网站不会替换已发布的手表安装包。

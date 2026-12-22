@@ -1,0 +1,39 @@
+name: Publish Beni preview
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - preview/Beni.html
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Prepare standalone watch face
+        run: |
+          mkdir site
+          cp preview/Beni.html site/index.html
+      - uses: actions/upload-pages-artifact@v5.0.1
+        with:
+          path: site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1
