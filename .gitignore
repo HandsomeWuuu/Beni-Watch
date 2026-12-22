@@ -1,0 +1,17 @@
+.DS_Store
+.vscode/
+*.der
+*.key
+*.pem
+*.p12
+*.pfx
+.env*
+*.prg
+*.PRG
+*.iq
+*.debug.xml
+*.zip
+/build/
+**/bin/
+__pycache__/
+.venv/

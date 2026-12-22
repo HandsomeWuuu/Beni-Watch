@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+  <iq:application id="9b05914c9207499680b7ddd412276405" type="watchface" name="@Strings.AppName" entry="BeniApp" launcherIcon="@Drawables.Icon" minApiLevel="3.2.0">
+    <iq:products><iq:product id="fr255"/></iq:products>
+    <iq:permissions/>
+    <iq:languages><iq:language>eng</iq:language></iq:languages>
+    <iq:barrels/>
+  </iq:application>
+</iq:manifest>
